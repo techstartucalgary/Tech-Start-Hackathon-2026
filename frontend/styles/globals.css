@@ -50,8 +50,32 @@
   --text-body-size: clamp(0.95rem, 1.5vw, 1.55rem);
   --text-label-size: 0.8rem;
 
+  /* Card labels: shared text sizes for every dashboard card (TeamInfoCard, ScheduleCard, ...).
+     Use these instead of hard-coded px so all card headings and text stay the same size. */
+  --text-card-title-size: 1.25rem;      /* main card heading, e.g. "Schedule", team name */
+  --text-card-subtitle-size: 0.8125rem; /* muted line under a heading, e.g. time zone, dates */
+  --text-card-item-title-size: 1rem;    /* heading of a row inside a card, e.g. "Opening Ceremony" */
+
   --line-height-tight: 0.9;
   --line-height-body: 1.35;
+
+  /* Layout */
+  --header-height: 72px;
+  --header-logo-height: 44px;
+  --header-padding-x: clamp(24px, 4vw, 58px);
+  --page-height: calc(100vh - var(--header-height));
+}
+
+@media (max-width: 600px) {
+  :root {
+    --header-height: 60px;
+    --header-logo-height: 36px;
+    --header-padding-x: 16px;
+  }
+}
+
+.page-content {
+  padding-top: var(--header-height);
 }
 
 html,
