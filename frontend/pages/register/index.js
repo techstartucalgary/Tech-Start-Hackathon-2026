@@ -23,18 +23,22 @@ export default function RegisterPage() {
         }
 
         .registration-shell {
-          display: grid;
-          grid-template-columns: 322px minmax(0, 1fr);
-          align-items: start;
+          display: flex;
+          align-items: flex-start;
           gap: 48px;
           max-width: 1296px;
           margin: 0 auto;
         }
 
         .introduction {
+          flex: 0 1 322px;
           display: grid;
           gap: 12px;
-          max-width: 322px;
+        }
+
+        .registration-shell > :global(.login-card) {
+          flex: 1;
+          max-width: none;
         }
 
         h1 {
@@ -55,8 +59,13 @@ export default function RegisterPage() {
           }
 
           .registration-shell {
-            grid-template-columns: minmax(0, 1fr);
+            flex-direction: column;
+            align-items: stretch;
             gap: 32px;
+          }
+
+          .introduction {
+            flex-basis: auto;
           }
         }
       `}</style>
