@@ -2,7 +2,7 @@ import LoginCard from '../../components/login-card/login-card';
 
 export default function RegisterPage() {
   return (
-    <main className="registration-page">
+    <div className="registration-page">
       <div className="registration-shell">
         <header className="introduction">
           <h1>Create your account.</h1>
@@ -17,7 +17,7 @@ export default function RegisterPage() {
       <style jsx>{`
         .registration-page {
           box-sizing: border-box;
-          min-height: 100vh;
+          min-height: var(--page-height);
           padding: 56px 72px;
           background: var(--color-dark-section-gradient-start);
         }
@@ -69,6 +69,6 @@ export default function RegisterPage() {
           }
         }
       `}</style>
-    </main>
+    </div>
   );
 }
